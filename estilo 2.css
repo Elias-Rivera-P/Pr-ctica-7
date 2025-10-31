@@ -1,0 +1,133 @@
+/* 1. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+/* 2.  */
+body {
+    font-family: Tahoma, Helvetica, sans-serif;
+    background-color: #ffffff; /* 4.  */
+}
+
+/* 5. */
+h1 {
+    font-size: 1.8em;
+    margin: 0.25em 0;
+    padding: 0.25em 0;
+}
+
+/* 6. */
+h2,
+p {
+    font-size: 0.9em;
+}
+
+/* 7. */
+p {
+    margin-bottom: 1em;
+}
+
+/* 8.  */
+article {
+    background-color: #F5F5F5;
+    width: 70%;
+    margin: 3em 1em 0 3em;
+}
+
+/* 9. */
+article .information {
+    clear: right;
+}
+
+/* 10. */
+figure {
+    position: relative;
+    float: left;
+    width: 143px;
+    height: 100px;
+    overflow: hidden;
+}
+
+/* 11.*/
+.overimage {
+    position: absolute;
+    top: 130px;
+    left: 0;
+    right: 0.5em;
+    bottom: 0.5em;
+    background-color: black;
+    color: white;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    font-size: 0.8em;
+    padding: 0 3px;
+}
+
+/* 12. */
+.information {
+    overflow: auto;
+    border-top: 1px solid #FF8800;
+}
+
+/* 13. */
+.linkbutton {
+    background-color: #FF8800;
+    color: white;
+    text-decoration: none;
+    font-size: 0.75em;
+    float: right;
+    padding: 0.8em;
+    margin-right: 1em;
+}
+
+/* 14. */
+footer {
+    background-color: #474747;
+    color: #cbcbcb;
+    min-width: 100%;
+    margin: 2em 0;
+    padding: 1em;
+}
+
+/* 15. */
+.footerSection {
+    margin-right: 1.5em;
+    padding: 0.26em;
+    overflow: hidden;
+    min-width: 70%;
+    border-top: 1px solid #FF8800;
+}
+
+/* 16. */
+.footer {
+    margin: 0 1.5em;
+    float: left;
+    border-top: 1px solid #FF8800;
+    max-width: 100%;
+}
+
+/* 17.  */
+.footer img {
+    margin: 3px;
+    width: 45px;
+    height: 45px;
+}
+
+/* 18.  */
+figcaption {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 0.25em;
+    margin: 0;
+}
+
+/* 19.  */
+h2 {
+    font-size: 1.2em;
+    margin: 0.25em 0;
+    padding: 0.25em 0;
+}

@@ -1,0 +1,127 @@
+/* 1.  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. */
+body {
+   
+    background-image: url('../images/art-background4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Six Caps", sans-serif; 
+    color: #333;
+}
+
+/* 3. */
+header {
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 1em 2em;
+    margin: 1em auto;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* 4. */
+header h1 {
+    font-size: 2em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 0.5em;
+    color: #000;
+}
+
+/* 5.  */
+header h2 {
+    font-size: 1em;
+    font-style: italic;
+    color: #666;
+}
+
+/* 6. */
+article {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 1.5em;
+    margin: 1em auto;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* 7. */
+article h2 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+    color: #000;
+}
+
+/* 8.  */
+article p:first-of-type {
+    font-size: 1em;
+    margin-bottom: 0.5em;
+    color: #555;
+}
+
+/* 9. */
+article p:last-of-type {
+    background-color: #666;
+    color: white;
+    font-size: 1.2em;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    text-align: center;
+    margin-top: 0.5em;
+}
+
+/* 10. */
+article footer {
+    margin-top: 1.5em;
+    padding-top: 1em;
+    border-top: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+/* 11.  */
+article footer a {
+    color: #007BFF;
+    text-decoration: underline;
+    font-size: 0.9em;
+}
+
+/* 12. */
+article footer img {
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+/* 13. */
+@media (max-width: 768px) {
+    body {
+        background-size: cover;
+    }
+
+    header {
+        padding: 0.8em 1em;
+        margin: 0.5em auto;
+        max-width: 90%;
+    }
+
+    article {
+        padding: 1em;
+        margin: 0.5em auto;
+        max-width: 90%;
+    }
+
+    article p:last-of-type {
+        font-size: 1em;
+        padding: 0.4em 0.8em;
+    }
+}
